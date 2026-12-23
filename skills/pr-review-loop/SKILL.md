@@ -43,10 +43,7 @@ Also run the **`code-review` skill** when it is installed in this session or rep
 Then add stack-specific review for the languages and frameworks the diff actually touches:
 
 1. **Use what is already installed.** A matching skill in this session or repo is the first choice — React/Next.js diffs want `vercel-react-best-practices`; Convex diffs want `convex-rules` plus the repo's generated `convex/_generated/ai/guidelines.md`.
-2. **Otherwise search.** `npx skills find <language or framework> </dev/null` — the redirect stops it waiting on the interactive picker. Results carry install counts, sorted high to low.
-3. **Judge by installs.** Take a skill only when it clears roughly 10K installs. That bar admits established publishers and keeps out one-off personal repos, which are unvetted and often abandoned.
-4. **Apply it without installing.** `npx skills use <owner>/<repo>@<skill> </dev/null` prints its guidance for this run and changes nothing on disk. Installing it permanently alters the user's setup — ask before doing that, and only when they want it kept.
-5. **When nothing clears the bar**, say so and review that stack on general principles.
+2. **If no installed skill matches**, say so and review that stack on general principles. Do not search for, fetch or install skills.
 
 ### 2. External Feedback
 
